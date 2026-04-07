@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickBite | Food Delivery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo-wrap">
+        <div class="logo">QB</div>
+        <div>
+          <h1>QuickBite</h1>
+          <p>Delivering happiness in minutes</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a class="ghost-btn nav-link" href="login.html">Login</a>
+        <a class="ghost-btn nav-link" href="register.html">Register</a>
+        <a class="ghost-btn nav-link" href="profile.html">Profile</a>
+        <button class="primary-btn" id="cartBtn">Cart <span id="cartCount">0</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="tag">India's fast food delivery experience</p>
+          <h2>Order from top restaurants near you</h2>
+          <p class="subtext">
+            Discover trending dishes, lightning-fast delivery, and the best offers curated for your cravings.
+          </p>
+          <div class="search-wrap">
+            <input type="text" id="searchInput" placeholder="Search for biryani, pizza, dosa..." />
+            <button id="searchBtn">Search</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Live Delivery</h3>
+          <p><span class="dot"></span> Rider is 7 mins away</p>
+          <div class="progress">
+            <span></span>
+          </div>
+          <ul>
+            <li>✅ Real-time tracking</li>
+            <li>🔥 Exclusive weekend deals</li>
+            <li>⭐ 4.8 avg customer rating</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="chips" id="chips"></section>
+
+      <section>
+        <div class="section-header">
+          <h3>Popular restaurants</h3>
+          <p id="resultCount"></p>
+        </div>
+        <div class="restaurant-grid" id="restaurantGrid"></div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="closeCart">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <p>Total: ₹<span id="cartTotal">0</span></p>
+        <button class="primary-btn full">Checkout</button>
+      </div>
+    </aside>
+
+    <div id="backdrop" class="backdrop" hidden></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
